@@ -4,17 +4,10 @@ A web-based Battleships game featuring an intelligent AI opponent powered by a u
 
 ## How to Run
 
-1. **Start the web server:**
-   ```bash
-   python3 -m http.server 8000
-   ```
+1. **Open the game:**
+   - Simply open `index.html` in your web browser
 
-2. **Open in browser:**
-   ```
-   http://localhost:8000
-   ```
-
-3. **Play the game:**
+2. **Play the game:**
    - Select ships from the left panel
    - Click "Rodar Navio" to rotate ship orientation
    - Place all your ships on your board (left side)
